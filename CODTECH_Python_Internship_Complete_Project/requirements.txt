@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+requests
+reportlab
+nltk
+scikit-learn
+joblib

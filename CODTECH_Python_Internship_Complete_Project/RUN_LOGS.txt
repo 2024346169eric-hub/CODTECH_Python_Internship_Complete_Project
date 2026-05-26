@@ -1,0 +1,161 @@
+===== task1_api_visualization.py =====
+RETURN CODE: 0
+STDOUT:
+API fetch failed. Using fallback sample data.
+Reason: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=28.6139&longitude=77.209&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m,precipitation_probability&forecast_days=1&timezone=auto (Caused by NameResolutionError("HTTPSConnection(host='api.open-meteo.com', port=443): Failed to resolve 'api.open-meteo.com' ([Errno -3] Temporary failure in name resolution)"))
+Figure(1400x1000)
+Task 1 completed successfully.
+CSV saved at: /mnt/data/CODTECH_Python_Internship_Complete_Project/Task_1_API_Integration_Visualization/outputs/task1_weather_api_data.csv
+Dashboard saved at: /mnt/data/CODTECH_Python_Internship_Complete_Project/Task_1_API_Integration_Visualization/outputs/task1_weather_visualization_dashboard.png
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/generated/interface/models.py", line 48821, in hydrate_crdt_from_proto
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/remote.py", line 747, in __call__
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+/mnt/data/CODTECH_Python_Internship_Complete_Project/Task_1_API_Integration_Visualization/task1_api_visualization.py:57: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  times = pd.date_range(datetime.now().replace(minute=0, second=0, microsecond=0), periods=24, freq="H")
+
+
+
+===== task2_pdf_report.py =====
+RETURN CODE: 0
+STDOUT:
+Task 2 completed successfully.
+PDF report saved at: /mnt/data/CODTECH_Python_Internship_Complete_Project/Task_2_Automated_Report_Generation/outputs/task2_automated_weather_report.pdf
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/generated/interface/models.py", line 48821, in hydrate_crdt_from_proto
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/remote.py", line 747, in __call__
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+/mnt/data/CODTECH_Python_Internship_Complete_Project/Task_2_Automated_Report_Generation/task2_pdf_report.py:35: FutureWarning: 'H' is deprecated and will be removed in a future version, please use 'h' instead.
+  times = pd.date_range(datetime.now().replace(minute=0, second=0, microsecond=0), periods=24, freq="H")
+
+
+
+===== task4_spam_detection_model.py =====
+RETURN CODE: 0
+STDOUT:
+Dataset download failed. Using fallback sample dataset.
+Reason: HTTPSConnectionPool(host='archive.ics.uci.edu', port=443): Max retries exceeded with url: /ml/machine-learning-databases/00228/smsspamcollection.zip (Caused by NameResolutionError("HTTPSConnection(host='archive.ics.uci.edu', port=443): Failed to resolve 'archive.ics.uci.edu' ([Errno -3] Temporary failure in name resolution)"))
+Model Accuracy: 50.0 %
+              precision    recall  f1-score   support
+
+         ham       0.50      1.00      0.67         2
+        spam       0.00      0.00      0.00         2
+
+    accuracy                           0.50         4
+   macro avg       0.25      0.50      0.33         4
+weighted avg       0.25      0.50      0.33         4
+
+Figure(600x500)
+\nCustom Predictions:
+Message: Congratulations, you won a free prize. Claim now!
+Prediction: spam
+--------------------------------------------------
+Message: Please complete your internship task and submit the report.
+Prediction: ham
+--------------------------------------------------
+Message: Urgent offer! Click the link to win cash.
+Prediction: spam
+--------------------------------------------------
+Task 4 completed successfully.
+Dataset saved at: /mnt/data/CODTECH_Python_Internship_Complete_Project/Task_4_ML_Model_Implementation/outputs/task4_spam_dataset.csv
+Model saved at: /mnt/data/CODTECH_Python_Internship_Complete_Project/Task_4_ML_Model_Implementation/models/task4_spam_detection_model.joblib
+Report saved at: /mnt/data/CODTECH_Python_Internship_Complete_Project/Task_4_ML_Model_Implementation/outputs/task4_model_evaluation_report.txt
+Confusion matrix saved at: /mnt/data/CODTECH_Python_Internship_Complete_Project/Task_4_ML_Model_Implementation/outputs/task4_confusion_matrix.png
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/generated/interface/models.py", line 48821, in hydrate_crdt_from_proto
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/remote.py", line 747, in __call__
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+
+
+===== task3_nlp_chatbot.py =====
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/generated/interface/models.py", line 48821, in hydrate_crdt_from_proto
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/remote.py", line 747, in __call__
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+[nltk_data] Error loading punkt: <urlopen error [Errno -3] Temporary
+[nltk_data]     failure in name resolution>
+[nltk_data] Error loading punkt_tab: <urlopen error [Errno -3]
+[nltk_data]     Temporary failure in name resolution>
+[nltk_data] Error loading wordnet: <urlopen error [Errno -3] Temporary
+[nltk_data]     failure in name resolution>
+Traceback (most recent call last):
+  File [35m"/mnt/data/CODTECH_Python_Internship_Complete_Project/Task_3_AI_Chatbot_NLP/task3_nlp_chatbot.py"[0m, line [35m80[0m, in [35m<module>[0m
+    processed_training_sentences = [[31mpreprocess_text[0m[1;31m(sentence)[0m for sentence in training_sentences]
+                                    [31m~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^[0m
+  File [35m"/mnt/data/CODTECH_Python_Internship_Complete_Project/Task_3_AI_Chatbot_NLP/task3_nlp_chatbot.py"[0m, line [35m76[0m, in [35mpreprocess_text[0m
+    tokens = nltk.word_tokenize(text)
+  File [35m"/opt/pyvenv/lib/python3.13/site-packages/nltk/tokenize/__init__.py"[0m, line [35m142[0m, in [35mword_tokenize[0m
+    sentences = [text] if preserve_line else [31msent_tokenize[0m[1;31m(text, language)[0m
+                                             [31m~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^[0m
+  File [35m"/opt/pyvenv/lib/python3.13/site-packages/nltk/tokenize/__init__.py"[0m, line [35m119[0m, in [35msent_tokenize[0m
+    tokenizer = _get_punkt_tokenizer(language)
+  File [35m"/opt/pyvenv/lib/python3.13/site-packages/nltk/tokenize/__init__.py"[0m, line [35m105[0m, in [35m_get_punkt_tokenizer[0m
+    return PunktTokenizer(language)
+  File [35m"/opt/pyvenv/lib/python3.13/site-packages/nltk/tokenize/punkt.py"[0m, line [35m1744[0m, in [35m__init__[0m
+    [31mself.load_lang[0m[1;31m(lang)[0m
+    [31m~~~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+  File [35m"/opt/pyvenv/lib/python3.13/site-packages/nltk/tokenize/punkt.py"[0m, line [35m1749[0m, in [35mload_lang[0m
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File [35m"/opt/pyvenv/lib/python3.13/site-packages/nltk/data.py"[0m, line [35m579[0m, in [35mfind[0m
+    raise LookupError(resource_not_found)
+[1;35mLookupError[0m: [35m
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - '/home/oai/nltk_data'
+    - '/opt/pyvenv/nltk_data'
+    - '/opt/pyvenv/share/nltk_data'
+    - '/opt/pyvenv/lib/nltk_data'
+    - '/usr/share/nltk_data'
+    - '/usr/local/share/nltk_data'
+    - '/usr/lib/nltk_data'
+    - '/usr/local/lib/nltk_data'
+**********************************************************************
+[0m

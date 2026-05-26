@@ -1,0 +1,8 @@
+Task 4: Spam Detection Model Evaluation\n=============================================\nAccuracy: 50.0%\n\n              precision    recall  f1-score   support
+
+         ham       0.50      1.00      0.67         2
+        spam       0.00      0.00      0.00         2
+
+    accuracy                           0.50         4
+   macro avg       0.25      0.50      0.33         4
+weighted avg       0.25      0.50      0.33         4

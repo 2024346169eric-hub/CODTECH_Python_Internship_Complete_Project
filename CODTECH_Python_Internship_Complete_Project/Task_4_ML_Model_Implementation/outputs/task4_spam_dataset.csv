@@ -1,0 +1,17 @@
+label,message
+ham,"Hi Eric, are we meeting for the project discussion today?"
+ham,Please submit the assignment before the deadline.
+ham,Can you send me the Python code for review?
+ham,Your class starts at 10 AM tomorrow.
+ham,Let us prepare the internship report together.
+ham,I will call you after the lecture.
+ham,The meeting has been rescheduled to Monday.
+ham,Please check your email for the project document.
+spam,Congratulations! You have won a free iPhone. Claim now!
+spam,URGENT! Your account has been selected for a cash prize.
+spam,Win money instantly by clicking this link.
+spam,You have won a lottery worth $5000. Reply WIN.
+spam,Get cheap loans approved immediately. Apply now.
+spam,Free entry in contest. Text YES to claim reward.
+spam,Limited offer! Buy now and get 90 percent discount.
+spam,Your number has been chosen for a special reward.
